@@ -1,0 +1,219 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            padding: 20px;
+        }
+
+        /* Navegación */
+        nav {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            font-family: "Bodoni Moda", serif;
+            font-weight: bold;
+            font-size: 18.5px;
+            display: flex;
+            list-style: none;
+            gap: 60px;
+        }
+
+        nav ul li {
+            cursor: pointer;
+        }
+
+        .nav_buttons {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav_buttons button {
+            padding: 10px 20px;
+            border: 2px solid black;
+            border-radius: 20px;
+            background: white;
+            cursor: pointer;
+        }
+
+        /* Layout principal */
+        .container {
+            display: flex;
+            gap: 20px;
+        }
+
+        .main-section {
+            flex: 4;
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+        }
+
+        .sidebar {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        /* Título principal */
+        h1 {
+            font-family: "Bodoni Moda", serif;
+            font-weight: bold;
+            font-size: 48px;
+            font-style: italic;
+
+            margin-bottom: 30px;
+        }
+
+        .see-all {
+            color: gray;
+            text-decoration: none;
+            float: right;
+            margin-top: 20px;
+        }
+
+        /* Artículo principal */
+        .main-article {
+            background: #b50415;
+            border-radius: 15px;
+            padding: 20px;
+            height: 400px;
+            position: relative;
+        }
+
+        .fecha {
+            font-family: "Cormorant", serif;
+            background: white;
+            padding: 5px 15px;
+            border-radius: 15px;
+            font-size: 14px;
+            display: inline-block;
+            margin-bottom: 10px;
+            font-weight: bolder ;
+
+        }
+
+        .categoria_etiqueta {
+            font-family: "Cormorant", serif;
+            background: white;
+            border: none;
+            padding: 5px 15px;
+            border-radius: 15px;
+            font-size: 14px;
+            font-weight: bolder ;
+        }
+
+        .imagen_ad{
+            position:absolute;
+            right: 55px;
+            bottom: 10px;
+            width: 250px;
+            border-radius: 5px;
+            height: 150px;
+            object-fit: cover;
+
+        }
+
+        .imagen_principal{
+            position: absolute;
+            right: 20px;
+            bottom: 20px;
+            width: 780px;
+            height: 360px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        .titulo_principal {
+            font-family: "Federant", serif;
+            color:white;
+            position: absolute;
+            bottom: 100px;
+            left: 60px;
+            font-size: 40px;
+            font-weight: bold;
+            max-width: 500px;
+        }
+
+
+        .card {
+            background: #782c2f;
+            border-radius: 15px;
+            padding: 20px;
+            height: 400px;
+            position: relative;
+        }
+
+        .ads_anuncio {
+            color: white;
+            border: 2px solid white;
+            padding: 3px 8px;
+            font-size: 9px;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        .ver_mas_btn {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            width: 30px;
+            height: 30px;
+            border: none;
+            border-radius: 50%;
+            background: white;
+            font-size: 18px;
+        }
+
+        .card h3 {
+            font-family: "Cormorant", serif;
+            font-weight: bold;
+            color: white;
+            font-size: 24px;
+            margin: 20px 0 10px 0;
+        }
+
+        .card p {
+            font-family: "Cormorant", serif;
+            color: white;
+            font-weight: bold;
+            font-size: 15px;
+            font-weight: bold;          
+        }
+
+        .photos-card {
+            background-image: url('rosalia2.avif');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .foto_btn {
+            font-family: "Cormorant", serif;
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            background: white;
+            border: none;               
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-size: 15px;
+            font-weight: bold;
+        }
